@@ -29,5 +29,3 @@ native copyright terms that apply the rule of the shorter term to foreign works.
 
 # Sources
 GIPFEL UND GLETSCHER DES NUN KUN [HathiTrust](https://babel.hathitrust.org/cgi/pt?id=yale.39002032491152&seq=1)
-
-
